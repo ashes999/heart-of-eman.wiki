@@ -12,3 +12,6 @@ Think simple, extend later.
 - Skill trees
 - Long quests and chains
 - A big world
+- Pets
+- Allies
+- Multiple towns
