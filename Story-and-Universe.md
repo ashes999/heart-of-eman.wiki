@@ -17,24 +17,26 @@
 
 # Present Day
 ## Medyan and Faith Cave
-- You flee to a far village (Medyan). Help out around town. Killing monsters in the local area that plague the people too.
-- Umar, forming the resistance quests you and recruits you, you seem strong. A fellow of faith.
-- You go to Faith Cave to prove your heart is good. The jinn inside appears as ... your mother :(
-- You come back alive. He's convinced.
+- You flee to a far village (Medyan). Help out around town. Killing monsters in the local area that plague the people too. Making dua for protection, keeping your identity secretive.
+- Umar, forming the resistance quests you and recruits you, you seem strong. An exchange of thankfulness; he's a fellow of faith.
+- You go to Faith Cave to prove your heart is good. The jinn inside appears as ... your mother :( more thankfulness, that you see who you are because of this.
+- You come back alive. He's convinced. More thankfulness.
 - Sends you to study under Abdullah ibn Salam.
 
 ## Abdullah ibn Salam
-- Guy lives far away. It's a long, rough journey in the wild. Desert? Dehydration? Dunno.
-- He trains you in a series of duals and also quests, to verify your faith (do you pick the right moral choice?). Maybe he teaches you skills too.
-- Maybe he teaches you blacksmithing. You need to be strong, dude.
-- Eventually, he says, go back to Umar -- got a message he's under attack!
-- You arrive and find him dying. Also makes dua for freedom.
+- Guy lives far away. It's a long, rough journey in the wild. Desert? Dehydration? Dunno. Patience, literally, because it's a huge map.
+- He trains you in a series of duals and also sends you on some quests, to verify your faith (do you pick the right moral choice?). Patience --  you have to prove yourself. Du'as for success.
+  - Maybe he teaches you skills too. 
+  - Maybe he teaches you blacksmithing. You need to be strong, dude.
+- Eventually, he says, go back to Umar -- got a message he's under attack! Tawakkul ala Allah
+- You arrive and find him dying. Also makes dua for freedom. He is thankful that he is shaheed.
 - The Baron is there. He taunts you to come challenge him in a duel.
 
 ## To The Baron
-- Making it to his stronghold is a series of maps and rough battles.
+- Making it to his stronghold is a series of maps and rough battles. Or maybe you dodge fighting because you don't want to shed blood unnecessarily?
 - He's surprised you made it. You tell him, you will fight only legally (not for revenge) -- you're allowed to challenge the leader for fiefdom
 - He agrees, you fight, he dies. The du'as are answered.
+- You are very thankful. You build a masjid and slaughter some sheep to feed the local people. They <3 u
 
 THE END!
 
