@@ -6,9 +6,38 @@
 # Universe Notes
 - It's a universe like ours, set in a medieval fantasy
 - It's a battle of faith and disbelief, that's ongoing
+- Parallel the story of Musa (alayhi salaam)
 
 # Backstory
-- Kufr is on the win right now, and it's time for  a reviver from our side
-- Guy makes du'a right before he dies; du'a is answered at the end of the game, years later
+- Region is ruled by The Empire, which is on disbelief and controlling people via magic
+- Good guys are under severe occupation and oppression, like Palestine
+- Ruler of the empire calls himself The Master, enslaved our people based on faith
+- Local baron is the one ruling your (greater) area, not The Master.
+- Baron hears you pray, come to kill you, your mom makes du'a and you flee as soldiers storm in.
 
 # Present Day
+## Medyan and Faith Cave
+- You flee to a far village (Medyan). Help out around town. Killing monsters in the local area that plague the people too.
+- Umar, forming the resistance quests you and recruits you, you seem strong. A fellow of faith.
+- You go to Faith Cave to prove your heart is good. The jinn inside appears as ... your mother :(
+- You come back alive. He's convinced.
+- Sends you to study under Abdullah ibn Salam.
+
+## Abdullah ibn Salam
+- Guy lives far away. It's a long, rough journey in the wild. Desert? Dehydration? Dunno.
+- He trains you in a series of duals and also quests, to verify your faith (do you pick the right moral choice?). Maybe he teaches you skills too.
+- Maybe he teaches you blacksmithing. You need to be strong, dude.
+- Eventually, he says, go back to Umar -- got a message he's under attack!
+- You arrive and find him dying. Also makes dua for freedom.
+- The Baron is there. He taunts you to come challenge him in a duel.
+
+## To The Baron
+- Making it to his stronghold is a series of maps and rough battles.
+- He's surprised you made it. You tell him, you will fight only legally (not for revenge) -- you're allowed to challenge the leader for fiefdom
+- He agrees, you fight, he dies. The du'as are answered.
+
+THE END!
+
+# Future Games (Defer)
+- Go after The Master himself.
+- Save your people from slavery
