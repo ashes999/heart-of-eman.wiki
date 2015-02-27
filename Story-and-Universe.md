@@ -1,5 +1,5 @@
 # Core Message
-- Reliance on the Almighty (power of du'a)
+- Reliance on the Almighty (tie your camel + power of du'a)
 - Thankfulness and patience (reflect often on what happens)
 - Stop whatever wrong you can (do the Right Thing; even small good deeds count)
 
