@@ -1,4 +1,4 @@
-- [[Main Plot]]
+- [[Mechanics]]
 - [[Beastiary]]
 - [[Items]]
 - [[Equipment]]
