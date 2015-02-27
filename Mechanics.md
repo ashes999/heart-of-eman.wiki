@@ -5,3 +5,10 @@ Think simple, extend later.
 - 2D top-down action RPG (like -Mana series)
 - Change weapons, equipment
 - Skills (double-edged, use them skilfully)
+- Linear quest
+
+# Defer
+- 2D side-view maps
+- Skill trees
+- Long quests and chains
+- A big world
