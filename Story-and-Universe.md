@@ -8,6 +8,7 @@
 - It's a battle of faith and disbelief, that's ongoing
 
 # Backstory
-
+- Kufr is on the win right now, and it's time for  a reviver from our side
+- Guy makes du'a right before he dies; du'a is answered at the end of the game, years later
 
 # Present Day
