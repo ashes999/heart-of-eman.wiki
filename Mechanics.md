@@ -19,6 +19,8 @@ Nice-to-have (if there's time):
 
 ## Specifics:
 
+Make it OUYA friendly, so we can easily get there later if we decide to.
+
 - Go with a single animation for attacking which rotates to the angle you're facing, like Demons Down Under -- not with fixed animations, like the Mana games.
 
 # Defer
