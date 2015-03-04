@@ -45,6 +45,6 @@
 THE END!
 
 # Future Games (Defer)
-- The Master heard about his baron, and investigates. Eventually, he will challenge you, and you have to go through his gauntlet of magicians.
-- Go after The Master himself. You can't win. Miracles happen, literally.
+- The Master heard about his baron, and investigates. Eventually, he will challenge you, and you have to go through his gauntlet of magicians (the other four barons, increasing in strength).
+- Go after The Master himself. You can't win. Miracles happen, literally. 
 - You will save your people from slavery
