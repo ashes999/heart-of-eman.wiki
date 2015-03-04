@@ -39,7 +39,7 @@
 ## To The Baron
 - Making it to his stronghold is a series of maps and rough battles. Or maybe you dodge fighting because you don't want to shed blood unnecessarily?
 - He's surprised you made it. You tell him, you will fight only legally (not for revenge) -- you're allowed to challenge the Baron for fiefdom. Nobody does, though, because they're magicians.
-- He agrees, you fight, he dies. The du'as are answered.
+- He agrees, you fight, he dies. Your eman overpowers his magic. The du'as are answered.
 - You are very thankful. You build a masjid and slaughter some sheep to feed the local people. They <3 u
 
 THE END!
