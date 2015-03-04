@@ -21,7 +21,8 @@ Nice-to-have (if there's time):
 
 Make it OUYA friendly, so we can easily get there later if we decide to.
 
-- Walk in four directions, not free-range.
+- Face four directions
+- Walk in four directions (can do diagonally), not free-range.
 - Attack animation is rotated to fit your direction. Just one animation per strike.
 
 # Defer
