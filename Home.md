@@ -8,6 +8,6 @@ This is a living wiki, work in progress.
  
 - silatsaif
   - Working title name (Heart of Eman?)
-  - Gameplay: how do you walk, fight, etc.?
+  - Art: swinging weapon proof-of-concept
 - ashes999
   - OUYA controller integration proof-of-concept
