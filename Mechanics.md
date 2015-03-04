@@ -5,6 +5,7 @@ Think simple, extend later.
 - 2D top-down action RPG (like -Mana series)
 - Change weapons, equipment
 - Skills (double-edged, use them skilfully)
+- Magic (deception), used against you
 - Linear quest
 
 # Defer
