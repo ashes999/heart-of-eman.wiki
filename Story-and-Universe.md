@@ -12,14 +12,18 @@
 - Region is ruled by The Empire, which is on disbelief and controlling people via magic
 - Good guys are under severe occupation and oppression, like Palestine
 - Ruler of the empire calls himself The Master, enslaved our people based on faith
-- Local baron is the one ruling your (greater) area, not The Master.
+- The master has some number (five?) of Barons who manage local regions for him, through magic. They have an order of strongest to weakest.
+- The hero lives in the region controlled by the weakest baron.
 - Baron hears you pray, come to kill you, your mom makes du'a and you flee as soldiers storm in.
 
 # Present Day
 ## Medyan and Faith Cave
 - You flee to a far village (Medyan). Help out around town. Killing monsters in the local area that plague the people too. Making dua for protection, keeping your identity secretive.
 - Umar, forming the resistance quests you and recruits you, you seem strong. An exchange of thankfulness; he's a fellow of faith.
-- You go to Faith Cave to prove your heart is good. The jinn inside appears as ... your mother :( more thankfulness, that you see who you are because of this.
+- You go to Faith Cave to prove your heart is good.
+  - The cave is run by a dark jinn. If defeated, he tells you about yourself.
+  - You see your mother's qareen?
+  - More thankfulness, that you see who you are because of this; you are a true believer.
 - You come back alive. He's convinced. More thankfulness.
 - Sends you to study under Abdullah ibn Salam.
 
@@ -34,7 +38,7 @@
 
 ## To The Baron
 - Making it to his stronghold is a series of maps and rough battles. Or maybe you dodge fighting because you don't want to shed blood unnecessarily?
-- He's surprised you made it. You tell him, you will fight only legally (not for revenge) -- you're allowed to challenge the leader for fiefdom
+- He's surprised you made it. You tell him, you will fight only legally (not for revenge) -- you're allowed to challenge the Baron for fiefdom. Nobody does, though, because they're magicians.
 - He agrees, you fight, he dies. The du'as are answered.
 - You are very thankful. You build a masjid and slaughter some sheep to feed the local people. They <3 u
 
