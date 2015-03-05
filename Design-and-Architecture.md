@@ -13,6 +13,19 @@ Without knowing what use-case we cater to, we don't know what we're doing here. 
 - If it's all data-driven, do we provide scripts for existing monsters, characters, etc. to modify?
 - Is it possible to create a Total Conversion? If so, are we just making ActionRpgMaker?
 
+
+If we use an entity-component system, entities are just components. We can define entities as components, using constructors, eg:
+
+```
+Slime {
+  Sprite: slime.png
+  Health: 40
+  Stats: { Strength: 20, Agility: 7 }
+}
+```
+
+Using some cleverness, we know `Sprite` means `Create a SpriteComponent`. Can we extend this, allowing users to create, compile, and drop their own components in, and reference them, passing in the values to the constructor?
+
 # Mods: Custom Assets
 
 We use a probing method for assets. If your plugin name is `blah` and you want to load `slime.png` we:
