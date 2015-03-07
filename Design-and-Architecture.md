@@ -4,6 +4,10 @@ Summary:
 - **Moddable and Data Driven:** You can change stats of items, monsters, etc. by editing data (text) files. You can replace sounds and images as you like. You can create new content.
 - **Cross-Platform:** Runs on Windows and Linux (desktop), and OUYA (if there's time).
 
+# Platform
+
+If plugin architecture is out, why not do it in Flash? We can sell the Android/OUYA version (or maybe the desktop version) for a nominal price (eg. $1).
+
 # Revisit Customization
 
 Without knowing what use-case we cater to, we don't know what we're doing here. There are lots of decisions to be made:
