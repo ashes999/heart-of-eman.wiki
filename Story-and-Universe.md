@@ -39,9 +39,11 @@
 
 ## To The Baron
 **Note:** The Baron quest is the final quest. Perhaps you can do optional side-quests and power up before you decide to take this on.
+
 **Capstone Ayah:** 
 ![](http://c00022506.cdn1.cloudfiles.rackspacecloud.com/3_200.png)
-O you who have believed, persevere and endure and remain stationed and fear Allah that you may be successful. [3:200]
+O you who have believed, persevere and endure and remain stationed and fear Allah that you may be successful. (3:200)
+
 - Making it to his stronghold is a series of maps and rough battles. Or maybe you dodge fighting because you don't want to shed blood unnecessarily?
 - He's surprised you made it. You tell him, you will fight only legally (not for revenge) -- you're allowed to challenge the Baron for fiefdom (a la Dune books, Paul vs. that guy at the end). Nobody does, though, because they're magicians.
 - He agrees, you fight, he dies. Your eman overpowers his magic. The du'as are answered.
