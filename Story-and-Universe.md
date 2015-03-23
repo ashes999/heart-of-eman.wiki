@@ -14,7 +14,7 @@
 - Ruler of the empire calls himself The Master, enslaved our people based on faith
 - The master has some number (five?) of Barons who manage local regions for him, through magic. They have an order of strongest to weakest.
 - The hero lives in the region controlled by the weakest baron.
-- Baron hears you pray, come to kill you, your mom makes du'a and you flee as soldiers storm in.
+- Baron hears you pray, come to kill you, your mom makes du'a and you flee as soldiers storm in. She dies.
 
 # Present Day
 ## Medyan and Faith Cave
