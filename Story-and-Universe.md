@@ -18,6 +18,10 @@
 
 # Present Day
 ## Medyan and Faith Cave
+**Capstone Ayah:** 
+![](http://c00022506.cdn1.cloudfiles.rackspacecloud.com/55_60.png)
+Is the reward for good [anything] but good? ([55:60](http://quran.com/55/60))
+
 - You flee to a far village (Medyan). Help out around town (quests). Killing monsters in the local area that plague the people too (more quests). Making dua for protection, keeping your identity secretive. (**Note:** Give da'wah through these quests. No deed is too small.)
 - Umar, forming the resistance, quests you and recruits you, you seem strong. An exchange of thankfulness; he's a fellow of faith.
 - You go to Faith Cave to prove your heart is good.
@@ -42,7 +46,7 @@
 
 **Capstone Ayah:** 
 ![](http://c00022506.cdn1.cloudfiles.rackspacecloud.com/3_200.png)
-O you who have believed, persevere and endure and remain stationed and fear Allah that you may be successful. (3:200)
+O you who have believed, persevere and endure and remain stationed and fear Allah that you may be successful. ([3:200][http://quran.com/3/200])
 
 - Making it to his stronghold is a series of maps and rough battles. Or maybe you dodge fighting because you don't want to shed blood unnecessarily?
 - He's surprised you made it. You tell him, you will fight only legally (not for revenge) -- you're allowed to challenge the Baron for fiefdom (a la Dune books, Paul vs. that guy at the end). Nobody does, though, because they're magicians.
