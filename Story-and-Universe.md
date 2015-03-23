@@ -18,11 +18,11 @@
 
 # Present Day
 ## Medyan and Faith Cave
-- You flee to a far village (Medyan). Help out around town. Killing monsters in the local area that plague the people too. Making dua for protection, keeping your identity secretive.
-- Umar, forming the resistance quests you and recruits you, you seem strong. An exchange of thankfulness; he's a fellow of faith.
+- You flee to a far village (Medyan). Help out around town (quests). Killing monsters in the local area that plague the people too (more quests). Making dua for protection, keeping your identity secretive. (**Note:** Give da'wah through these quests. No deed is too small.)
+- Umar, forming the resistance, quests you and recruits you, you seem strong. An exchange of thankfulness; he's a fellow of faith.
 - You go to Faith Cave to prove your heart is good.
-  - The cave is run by a dark jinn. If defeated, he tells you about yourself.
-  - You see your mother's qareen?
+  - The cave is run by an evil jinn. If defeated, he tells you about yourself. Mockingly.
+  - You see your mother's qareen, possibly. You disspel this (rightly) as not her.
   - More thankfulness, that you see who you are because of this; you are a true believer.
 - You come back alive. He's convinced. More thankfulness.
 - Sends you to study under Abdullah ibn Salam.
@@ -37,6 +37,8 @@
 - The Baron is there. He taunts you to come challenge him in a duel.
 
 ## To The Baron
+**Note:** The Baron quest is the final quest. Perhaps you can do optional side-quests and power up before you decide to take this on.
+
 - Making it to his stronghold is a series of maps and rough battles. Or maybe you dodge fighting because you don't want to shed blood unnecessarily?
 - He's surprised you made it. You tell him, you will fight only legally (not for revenge) -- you're allowed to challenge the Baron for fiefdom. Nobody does, though, because they're magicians.
 - He agrees, you fight, he dies. Your eman overpowers his magic. The du'as are answered.
