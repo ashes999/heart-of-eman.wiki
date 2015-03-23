@@ -40,13 +40,13 @@
 **Note:** The Baron quest is the final quest. Perhaps you can do optional side-quests and power up before you decide to take this on.
 
 - Making it to his stronghold is a series of maps and rough battles. Or maybe you dodge fighting because you don't want to shed blood unnecessarily?
-- He's surprised you made it. You tell him, you will fight only legally (not for revenge) -- you're allowed to challenge the Baron for fiefdom. Nobody does, though, because they're magicians.
+- He's surprised you made it. You tell him, you will fight only legally (not for revenge) -- you're allowed to challenge the Baron for fiefdom (a la Dune books, Paul vs. that guy at the end). Nobody does, though, because they're magicians.
 - He agrees, you fight, he dies. Your eman overpowers his magic. The du'as are answered.
-- You are very thankful. You build a masjid and slaughter some sheep to feed the local people. They <3 u
+- You are very thankful. You build a masjid and slaughter some sheep to feed the local people. They :heart: u
 
 THE END!
 
 # Future Games (Defer)
 - The Master heard about his baron, and investigates. Eventually, he will challenge you, and you have to go through his gauntlet of magicians (the other four barons, increasing in strength).
 - Go after The Master himself. You can't win. Miracles happen, literally. 
-- You will save your people from slavery
+- You will save your people from slavery; perhaps being chased to the ocean and a miracle occurs.
