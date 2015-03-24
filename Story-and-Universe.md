@@ -22,6 +22,8 @@
 ![](http://c00022506.cdn1.cloudfiles.rackspacecloud.com/55_60.png)
 Is the reward for good [anything] but good? ([55:60](http://quran.com/55/60))
 
+Note: there are many quests you can do, mostly good, and they raise your level of faith. Most are optional, unless noted otherwise. There's no visible faith meter though; just the friends you have in the final area.
+
 - You flee to a far village (Medyan). Help out around town (quests). Killing monsters in the local area that plague the people too (more quests). Making dua for protection, keeping your identity secretive. (**Note:** Give da'wah through these quests. No deed is too small.)
 - Umar, forming the resistance, quests you and recruits you, you seem strong. An exchange of thankfulness; he's a fellow of faith.
 - You go to Faith Cave to prove your heart is good.
