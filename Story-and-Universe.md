@@ -52,6 +52,7 @@ O you who have believed, persevere [be patient] and endure [be patient between e
 - Making it to his stronghold is a series of maps and rough battles. Or maybe you dodge fighting because you don't want to shed blood unnecessarily?
 - You don't go alone. Based on the ayah, you go as a group, and must remain patient against their group. The number depends on your eman / good deeds. You lose some friends along the way, though :(
 - He's surprised you made it. You tell him, you will fight only legally (not for revenge) -- you're allowed to challenge the Baron for fiefdom (a la Dune books, Paul vs. that guy at the end). Nobody does, though, because they're magicians.
+- His difficulty cuts down proportionally to the number of your group still alive.
 - He agrees, you fight, he dies. Your eman overpowers his magic. The du'as are answered.
 - You are very thankful. You build a masjid and slaughter some sheep to feed the local people. They :heart: u
 
