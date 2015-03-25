@@ -1,6 +1,6 @@
 # Technical Risks
 
-Action items now live in [this epic](https://github.com/ashes999/faithful-heart/issues/1).
+Action items now live in [this epic](https://github.com/ashes999/faithful-heart/issues/1). This contains known risks or risks we have to do something about.
 
 - **OUYA Support:** The path to OUYA controller integration is not that clear.
 - **It's not moddable:** Is a data-driven architecture with JSON maps/etc. enough? Will it be a crying shame if we can't mod the built-in game events? Discuss and figure it out. If events are just messages, we might be able to do something.
