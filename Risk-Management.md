@@ -12,7 +12,7 @@
 # Content Risks
 
 - **Rework:** Finalize the story and major events, agree together, and move forward.
-- **Animation Quality:** We need a proof-of-concept to verify that we can make quality animation.
+- **Animation Quality and Quantity:** We need a proof-of-concept to verify that we can make quality animation. And that it's not too much work. We need to know: 1) number of frames per animation to look good, and 2) directions: left/right only, or including up/down, or including diagonals.
   - [x] `@ashes999` to make a proof-of-concept where the user can walk around, with animation.
   - [ ] `@silatsaif` to use it to test and tweak a placeholder sword-attack animation
 - **Game Size:** Is `960x540` big enough? Does it look good? Should we do this and scale up to 2x on OUYA, or make the game `1920x1280` and scale down for desktops?
