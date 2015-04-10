@@ -11,6 +11,5 @@ Action items now live in [this epic](https://github.com/ashes999/faithful-heart/
 
 - **Rework:** Finalize the story and major events, agree together, and move forward.
 - **Animation Quality and Quantity:** We need a proof-of-concept to verify that we can make quality animation. And that it's not too much work. We need to know: 1) number of frames per animation to look good, and 2) directions: left/right only, or including up/down, or including diagonals.
-- **Game Size:** Is `960x540` big enough? Does it look good? Should we do this and scale up to 2x on OUYA, or make the game `1920x1280` and scale down for desktops?
 - **Too much / too hard random:** This is hard. How much is random? To start, just hard-code everything as data. Forget PCG. Just the main world and/or maps can be non-random. Then discuss what to randomize.
 - **Distinct Worlds:** If it's procedurally-generated, how do we create unique, distinct worlds? What are the parameters we use? Eg. materials (gold vs. silver), skills, special items (rainbow sword vs. arcane axe)? Monsters? Monster types? Discuss.
