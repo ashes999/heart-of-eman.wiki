@@ -1,6 +1,6 @@
 # Technical Risks
 
-Action items now live in [this epic](https://github.com/ashes999/faithful-heart/issues/1). This contains known risks or risks we have to do something about.
+Action items now live in [this epic](https://github.com/ashes999/faithful-heart/issues/1). This contains our plan to tackle risks. Once they're resolved, you can delete them from the below list.
 
 - **It's a big game to make:** Focus intensely on the MVP and cut scope aggressively to get it small and get the MVP done ASAP, even with crap graphics (eg. single-colour blocks) and hard-coded or pure random PCG.
 - **Animation:** Can we make polished animations for this easily? Scope it out together.
