@@ -11,6 +11,8 @@ Required:
 - Skills (double-edged, use them skilfully)
 - Magic (deception), used against you
 - Linear quest
+- Death
+  - Permadeath, "died since the last save", or "lose half gold and return to town"? Or all three as difficulty modes that you can change, at any time?
 
 Nice-to-have (if there's time):
 
